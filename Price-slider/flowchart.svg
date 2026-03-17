@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" fill="none">
+  <defs>
+    <style> .title{font:700 14px/1.2 'Inter',sans-serif; fill:#e6eef8 } .box{fill:#0b1220;stroke:#20364a;stroke-width:1.5} .arrow{stroke:#9fb0c8; stroke-width:2; fill:none; marker-end:url(#arrowhead)} </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9fb0c8" />
+    </marker>
+  </defs>
+
+  <rect x="20" y="20" width="200" height="60" rx="10" class="box"/>
+  <text x="120" y="55" text-anchor="middle" class="title">User opens page</text>
+
+  <rect x="20" y="100" width="200" height="60" rx="10" class="box"/>
+  <text x="120" y="135" text-anchor="middle" class="title">Select country</text>
+
+  <rect x="240" y="20" width="200" height="60" rx="10" class="box"/>
+  <text x="340" y="55" text-anchor="middle" class="title">Adjust min / max sliders</text>
+
+  <rect x="460" y="20" width="200" height="60" rx="10" class="box"/>
+  <text x="560" y="55" text-anchor="middle" class="title">UI updates values & track</text>
+
+  <path class="arrow" d="M120 80 L120 100" />
+  <path class="arrow" d="M220 130 L238 130" />
+  <path class="arrow" d="M220 50 L238 50" />
+  <path class="arrow" d="M440 50 L458 50" />
+
+  <rect x="240" y="120" width="200" height="60" rx="10" class="box"/>
+  <text x="340" y="155" text-anchor="middle" class="title">Apply / Reset selection</text>
+
+  <path class="arrow" d="M560 80 L560 120" />
+  <path class="arrow" d="M340 80 L340 120" />
+
+  <rect x="460" y="220" width="200" height="60" rx="10" class="box"/>
+  <text x="560" y="255" text-anchor="middle" class="title">(Optional) Filter Results</text>
+
+  <path class="arrow" d="M340 180 L458 240" />
+</svg>

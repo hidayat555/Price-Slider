@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Price Slider — Beautiful UI</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<main class="page">
+			<section class="card">
+				<header class="card-header">
+					<h1>Price Range</h1>
+					<p class="subtitle">Select a comfortable price range — live preview</p>
+				</header>
+
+						<div class="controls-row">
+							<label for="countrySelect" class="country-label">Country:</label>
+										<select id="countrySelect" class="country-select" aria-label="Select country for currency and range">
+											<!-- Populated dynamically with all countries -->
+										</select>
+						</div>
+
+						<div class="price-display">
+							<div class="price-pill">Min: <span id="minPrice">$25,000</span></div>
+							<div class="price-pill">Max: <span id="maxPrice">$75,000</span></div>
+						</div>
+
+				<div class="slider-wrap">
+					  <input type="range" id="minRange" class="range range-min" min="0" max="100000" step="1" value="25000">
+					  <input type="range" id="maxRange" class="range range-max" min="0" max="100000" step="1" value="75000">
+					<div class="range-track" aria-hidden="true"></div>
+				</div>
+
+				<div class="actions">
+					<button id="applyBtn" class="btn primary">Apply</button>
+					<button id="resetBtn" class="btn ghost">Reset</button>
+				</div>
+
+				<footer class="card-footer">
+					<small>Tip: Use arrow keys when a handle is focused for precise changes.</small>
+				</footer>
+			</section>
+
+			<aside class="flow">
+				<h2>Flow</h2>
+				<ol>
+					<li>User opens page</li>
+					<li>User adjusts the min / max sliders</li>
+					<li>UI updates live values and colored track</li>
+					<li>User applies or resets the selection</li>
+				</ol>
+
+		
+			</aside>
+		</main>
+
+			<script src="countries.js"></script>
+			<script src="script.js"></script>
+	</body>
+</html>

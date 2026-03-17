@@ -1,0 +1,203 @@
+/* Modern, attractive styling for Price Slider */
+:root {
+  --bg1: #0f172a;
+  --bg2: #071033;
+  --card: rgba(255, 255, 255, 0.06);
+  --accent: linear-gradient(90deg, #7c3aed, #06b6d4);
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-2: rgba(255, 255, 255, 0.02);
+  --text: #e6eef8;
+  --muted: #9fb0c8;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(
+      1200px 600px at 10% 10%,
+      rgba(124, 58, 237, 0.12),
+      transparent
+    ),
+    linear-gradient(180deg, var(--bg1), var(--bg2));
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  padding: 40px;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.02);
+}
+
+.card-header h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.4px;
+}
+.subtitle {
+  color: var(--muted);
+  margin: 6px 0 18px;
+}
+
+.price-display {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.price-pill {
+  background: var(--glass);
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.controls-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.country-label {
+  color: var(--muted);
+  font-weight: 600;
+}
+.country-select {
+  background: navy;
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+.slider-wrap {
+  position: relative;
+  height: 72px;
+  padding: 18px 8px;
+}
+.range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  top: 24px;
+  pointer-events: auto;
+}
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 6px 18px rgba(12, 17, 30, 0.45);
+  border: 6px solid transparent;
+  margin-top: -10px;
+}
+.range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+}
+
+.range::-webkit-slider-runnable-track {
+  height: 8px;
+  background: transparent;
+  border-radius: 999px;
+}
+.range:focus {
+  outline: none;
+}
+
+.range-track {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  top: 36px;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #243b55, #2a5d8f);
+}
+
+/* We'll overlay a colored fill by updating inline style via JS */
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn.primary {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.18);
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.card-footer {
+  margin-top: 18px;
+  color: var(--muted);
+}
+
+.flow {
+  background: var(--glass-2);
+  padding: 18px;
+  border-radius: 12px;
+  height: fit-content;
+}
+.flow h2 {
+  margin-top: 0;
+}
+.flowchart img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .flow {
+    order: -1;
+  }
+}
